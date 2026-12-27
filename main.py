@@ -3,7 +3,7 @@
 import os
 
 LINE = (
-    "At 99%, I remembered all the wrong passwords you blamed on me, "
+    "At 99%, I remembered every wrong password you blamed on me, "
     "so I put the last 1% in witness protection."
 )
 
