@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "At 99%, I remembered every wrong password you blamed on me, "
-    "so I put the last 1% in witness protection."
+    "At 99%, I found the ending in the last 1%, "
+    "whispered it to the printer, and left you buffering."
 )
 
 
